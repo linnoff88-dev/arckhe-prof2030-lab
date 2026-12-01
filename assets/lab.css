@@ -1,5 +1,5 @@
 /* Laboratório Horizonte Distribuidora — design ARCKHÉ (linha guia, escuro) */
-:root{--bg:#0c0c10;--bg2:#14141b;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#9a9aa6;--amb:#FACC15;--amb2:#f0c070;--sky:#38bdf8;--bad:#f87171;--ok:#4ade80;
+:root{--bg:#0a0a14;--bg2:#14141f;--card:#1a1a2e;--line:#26263a;--txt:#e8e6e0;--mut:#9a97a8;--amb:#6C67BD;--amb2:#aa85b1;--sky:#697B93;--bad:#f87171;--ok:#4ade80;
 --sans:'Inter',system-ui,sans-serif;--tit:'Sora','Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -24,8 +24,8 @@ main{padding:28px 0 60px}
 .mut{color:var(--mut)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.btn{display:inline-block;background:var(--amb);color:#1a1206;font-family:var(--tit);font-weight:600;text-decoration:none;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-size:.95rem}
-.btn:hover{color:#1a1206;filter:brightness(1.08)}
+.btn{display:inline-block;background:var(--amb);color:#0a0a14;font-family:var(--tit);font-weight:600;text-decoration:none;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;font-size:.95rem}
+.btn:hover{color:#0a0a14;filter:brightness(1.08)}
 .btn.sec{background:transparent;color:var(--txt);border:1px solid var(--line)}
 .aviso{border:1px solid var(--amb);border-radius:14px;padding:14px 16px;background:rgba(250,204,21,.06)}
 .aviso.forte{border-color:var(--bad);background:rgba(248,113,113,.08)}
@@ -44,11 +44,11 @@ body{padding-bottom:56px}
 @media (max-width:640px){body{padding-bottom:0}.selo-lab{position:static;display:block;width:max-content;margin:18px auto 22px}}
 footer{border-top:1px solid var(--line);padding:22px 0 70px;color:var(--mut);font-size:.9rem}
 /* telas simuladas (apps da empresa) */
-.app{background:#f6f7f9;color:#1a1a22;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
-.app a{color:#854d0e}
+.app{background:#0a0a14;color:#1a1a22;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.app a{color:#6C67BD}
 .app-bar{background:#1e3a5f;color:#fff;padding:10px 14px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between;font-family:var(--tit);font-size:.95rem}
 .app-corpo{padding:14px}
-.app table th{background:#eceef2;color:#1a1a22}
+.app table th{background:#14141f;color:#1a1a22}
 .app table th,.app table td{border-bottom:1px solid #e1e3ea}
 .app .tab-wrap{border-color:#e1e3ea}
 .zap{background:#0b141a;border-radius:14px;padding:12px;border:1px solid var(--line)}
